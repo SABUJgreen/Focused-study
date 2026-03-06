@@ -1,0 +1,12 @@
+# Focused Study Room Development Plan
+
+- [/] STEP 1: project initialization and dependencies
+- [ ] STEP 2: folder structure design
+- [ ] STEP 3: MongoDB connection and database models
+- [ ] STEP 4: API routes (create room, join room, fetch room info)
+- [ ] STEP 5: UI pages (landing page, room page)
+- [ ] STEP 6: Socket.io server implementation
+- [ ] STEP 7: Real-time events (join, leave, start, sync, message)
+- [ ] STEP 8: Pomodoro timer synchronization
+- [ ] STEP 9: React components (Timer, Participants, ChatBox)
+- [ ] STEP 10: App deployment preparation
